@@ -54,6 +54,9 @@ export interface Incident {
 export interface SosAlert {
   id: string
   residentName: string
+  type: 'Panic' | 'Medical' | 'Fire'
+  address: string
+  phone: string
   lat: number
   lng: number
   distanceKm: number
@@ -200,6 +203,9 @@ export const SOS_ALERTS: SosAlert[] = [
   {
     id: 'sos-1',
     residentName: 'Grace Kruger',
+    type: 'Medical',
+    address: '14 Oak Avenue, Ward 12',
+    phone: '083 555 0192',
     ...around(0.003, -0.004),
     distanceKm: 0.5,
     triggeredAt: minsAgo(2),
@@ -215,6 +221,9 @@ export const SOS_ALERTS: SosAlert[] = [
   {
     id: 'sos-2',
     residentName: 'Peter Mokoena',
+    type: 'Panic',
+    address: '208 Riverside Road, Ward 9',
+    phone: '071 555 4471',
     ...around(-0.008, 0.01),
     distanceKm: 2.1,
     triggeredAt: minsAgo(6),

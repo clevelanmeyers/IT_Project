@@ -6,7 +6,7 @@ import {
   incidentMarkers,
   homeMarker,
   type MapMarker,
-} from '@/components/safety-map'
+} from '@/lib/markers'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {

@@ -59,6 +59,18 @@ export function patrolMarkers(patrols: Patrol[]): MapMarker[] {
     }))
 }
 
+export function commandMarkers(
+  incidents: Incident[],
+  alerts: SosAlert[],
+  patrols: Patrol[],
+): MapMarker[] {
+  return [
+    ...sosMarkers(alerts),
+    ...incidentMarkers(incidents),
+    ...patrolMarkers(patrols),
+  ]
+}
+
 export const homeMarker: MapMarker = {
   id: 'home',
   lat: HOME_CENTER.lat,
